@@ -3,6 +3,45 @@
 Aplicación web desarrollada con React, TypeScript y TailwindCSS para gestionar tareas. Consume la API REST del backend para realizar operaciones CRUD sobre tareas.
 
 
+## Requisitos Previos
+
+- React 19+
+- npm o yarn
+
+## Instalación y Configuración
+
+### 1. Instalar dependencias
+
+```bash
+npm install
+```
+
+### 2. Configurar variables de entorno
+
+Copia el archivo de ejemplo y edita con tus credenciales:
+
+```bash
+cp .env.example .env
+```
+
+Edita `.env`:
+
+```env
+
+VITE_API_URL=http://localhost:3000
+
+```
+
+## Ejecución
+
+### Modo desarrollo (con hot-reload)
+
+```bash
+npm run dev
+```
+
+El servidor estará disponible en `http://localhost:5173`
+
 ### Ejecutar pruebas
 
 ```bash
